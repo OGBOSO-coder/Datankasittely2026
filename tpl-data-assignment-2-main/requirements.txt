@@ -2,3 +2,4 @@ SQLAlchemy
 alembic
 requests
 pandas
+streamlit
